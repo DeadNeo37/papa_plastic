@@ -29,11 +29,11 @@
 @include("blocks.header")
 @include("blocks.banner")
 @include("blocks.about")
-@include("blocks.stuff")
+{{--@include("blocks.stuff")--}}
 @include("blocks.services")
-@include("blocks.news")
+{{--@include("blocks.news")--}}
 @include("blocks.gallery")
-@include("blocks.clients")
+{{--@include("blocks.clients")--}}
 {{--@include("blocks.contacts")--}}
 {{--@include("blocks.map")--}}
 @include("blocks.footer")

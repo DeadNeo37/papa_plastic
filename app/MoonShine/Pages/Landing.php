@@ -53,14 +53,12 @@ class Landing extends Page
                         ->disk('images')
                         ->setValue($settings->getStringValue("logoImage"))
                         ->allowedExtensions(['jpg', 'jpeg', 'png', 'gif', 'svg', 'webp'])
-                        ->removable()
-                        ->required(),
+                        ->removable(),
 //                    Image::make('Логотип', 'logo')
 //                        ->multiple()
 //                        ->disk('images')
 //                        ->allowedExtensions(['jpg', 'jpeg', 'png', 'gif', 'webp'])
-//                        ->removable()
-//                        ->required(),
+//                        ->removable(),
                 ])
                 ->submit(
                     label: 'Сохранить данные',
@@ -90,8 +88,7 @@ class Landing extends Page
                         ->setValue($settings->getStringValue("bannerImage"))
                         ->disk('images')
                         ->allowedExtensions(['jpg', 'jpeg', 'png', 'gif', 'svg', 'webp'])
-                        ->removable()
-                        ->required(),
+                        ->removable(),
                 ])
                 ->submit(label: 'Сохранить данные', attributes: ['class' => 'btn-primary'])
         ];
@@ -125,8 +122,7 @@ class Landing extends Page
                         ->setValue($settings->getStringValue("leftImage"))
                         ->disk('images')
                         ->allowedExtensions(['jpg', 'jpeg', 'png', 'gif', 'svg', 'webp'])
-                        ->removable()
-                        ->required(),
+                        ->removable(),
 
                     Text::make('Правый заголовок', 'rightTitle')
                         ->setValue($settings->getStringValue("rightTitle"))
@@ -148,8 +144,7 @@ class Landing extends Page
                         ->setValue($settings->getStringValue("rightImage"))
                         ->disk('images')
                         ->allowedExtensions(['jpg', 'jpeg', 'png', 'gif', 'svg', 'webp'])
-                        ->removable()
-                        ->required(),
+                        ->removable(),
 
                 ])
                 ->submit(label: 'Сохранить данные', attributes: ['class' => 'btn-primary'])
@@ -340,7 +335,6 @@ class Landing extends Page
             FormBuilder::make(route('saveGalleryBlock'))
                 ->fields([
                     Text::make('Название', 'title')
-                        ->required()
                         ->placeholder('Введите название'),
 
                 ])
@@ -355,7 +349,6 @@ class Landing extends Page
             FormBuilder::make(route('saveClientsBlock'))
                 ->fields([
                     Text::make('Название', 'title')
-                        ->required()
                         ->placeholder('Введите название'),
 
                 ])
@@ -370,7 +363,6 @@ class Landing extends Page
             FormBuilder::make(route('saveFooterBlock'))
                 ->fields([
                     Text::make('Название', 'title')
-                        ->required()
                         ->placeholder('Введите название'),
 
                 ])

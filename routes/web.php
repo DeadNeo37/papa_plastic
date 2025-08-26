@@ -10,12 +10,12 @@ Route::get('/', function (LandingView $landingView) {
         'header' => $landingView->getHeaderFields(),
         'banner' => $landingView->getBannerFields(),
         'aboutUs' => $landingView->getAboutUsFields(),
-        'clients' => $landingView->getClientsFields(),
+//        'clients' => $landingView->getClientsFields(),
         'services' => $landingView->getServiceFields(),
-        'team' => $landingView->getCommandFields(),
+//        'team' => $landingView->getCommandFields(),
         'gallery' => $landingView->getGalleryFields(),
         'footer' => $landingView->getFooterFields(),
-        'news' => $landingView->getNewsFields(),
+//        'news' => $landingView->getNewsFields(),
         "reviews" => collect($landingView->getReviewsFields()["list"])->chunk(2)->toArray()
     ]);
 
